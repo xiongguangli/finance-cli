@@ -1,0 +1,10 @@
+# 本地数据库文件（账目数据）
+finance.db
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
